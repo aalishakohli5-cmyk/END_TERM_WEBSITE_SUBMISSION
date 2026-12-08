@@ -1,29 +1,98 @@
-# Integration Career Institute – Website
+# Integration Career Institute Website
 
-Website for **Integration Career Institute** ("By Om Suthar Sir & Team"), a coaching institute for Classes 1st–12th at 15-C, Sunder Nagar, Rangoli Garden Road, Vaishali Nagar West, Jaipur.
+A responsive static website for **Integration Career Institute**, led by **Om Suthar Sir & Team** in Vaishali Nagar West, Jaipur.
+
+The site promotes courses for Classes 1–12, highlights board results, showcases the institute, and provides a 3-day free-demo enquiry flow through WhatsApp.
+
+<p align="center">
+  <img src="images/building.jpg" alt="Front view of Integration Career Institute" width="720">
+</p>
 
 ## Features
-- Responsive, mobile-first design (HTML5, Tailwind CSS, vanilla JavaScript)
-- Infinite filmstrip of board toppers with photos and subject marks
-- Interactive course tabs (Class 11–12, 6–10, 1–5)
-- Photo gallery with filters and full-screen viewer (building, signboard, classrooms)
-- Embedded Google Map, directions and WhatsApp/call buttons
-- "Book 3-Day Free Demo" form with validation that opens a pre-filled WhatsApp message
-- Parents' FAQ, "how the demo works" steps, accessibility basics (skip link, ARIA tabs, reduced-motion support)
 
-## Tech
-HTML5 · Tailwind CSS (pre-built into `style.css`, no CDN) · Vanilla JS · Google Fonts · GitHub Pages
+- Mobile-first, responsive layout
+- Courses for Classes 1–5, 6–10, and 11–12
+- Science, Commerce, and Humanities sections
+- Animated board-toppers reel
+- Filterable gallery with an accessible full-screen lightbox
+- Google Maps embed, directions, phone, and WhatsApp links
+- Validated demo form that opens a pre-filled WhatsApp message
+- Frequently asked questions and demo process
+- Skip navigation, ARIA tabs, keyboard controls, and reduced-motion support
 
-## Structure
+## Technology
+
+| Area | Technology |
+| --- | --- |
+| Structure | HTML5 |
+| Styling | Pre-built Tailwind CSS utilities and custom CSS |
+| Interactivity | Vanilla JavaScript |
+| Typography | Google Fonts |
+| Location | Google Maps |
+| Hosting | GitHub Pages or another static host |
+
+There is no build process or package installation required.
+
+## Project Structure
+
+```text
+.
+├── index.html    # Page structure, content, metadata, and external links
+├── style.css     # Pre-built Tailwind utilities and custom styles
+├── script.js     # Toppers reel, gallery, tabs, menu, and demo form
+└── images/       # Institute, classroom, poster, and student images
 ```
-index.html     page content
-style.css      pre-built Tailwind utilities + custom CSS
-script.js      JavaScript (reel, gallery, tabs, form)
-images/        institute, classroom and student photos (used with the owner's permission)
+
+## Run Locally
+
+1. Open `index.html` directly in a browser, or
+2. Start a local static server:
+
+```bash
+python3 -m http.server 8000
 ```
 
-## AI use
-AI (Claude) was used to generate code, improve the design and clean up photos; layout, content and branding decisions were reviewed and chosen by the student.
+Then visit [http://localhost:8000](http://localhost:8000).
 
-## Run / deploy
-Open `index.html` in a browser, or enable GitHub Pages (Settings → Pages → Deploy from branch → `main` / root).
+## Deploy to GitHub Pages
+
+1. Push the project to a GitHub repository.
+2. Open **Settings → Pages**.
+3. Under **Build and deployment**, select **Deploy from a branch**.
+4. Choose the `main` branch and the repository root.
+5. Save and wait for GitHub Pages to publish the site.
+
+The project can also be deployed to Netlify, Vercel, Cloudflare Pages, or another static hosting provider.
+
+## Demo Booking
+
+The demo form validates:
+
+- Student name
+- Class or stream
+- A 10-digit Indian mobile number
+
+After successful validation, it opens WhatsApp with a pre-filled enquiry addressed to:
+
+**Phone / WhatsApp:** +91 95874 88284
+
+The form does not submit or store personal information on a server.
+
+## Customization
+
+- Edit page content and section layout in `index.html`.
+- Change colors and visual styles in `style.css`.
+- Update topper data and gallery entries in `script.js`.
+- Replace or add assets in `images/`.
+- Update the WhatsApp number consistently in `index.html` and `script.js`.
+- Update the address and Google Maps links in `index.html`.
+
+## Content and Assets
+
+Institute, classroom, gallery, and student-result assets should only be used with appropriate permission. Do not publish or reuse student images or result information without consent.
+
+## Location
+
+**Integration Career Institute**  
+15-C, Sunder Nagar, Rangoli Garden Road  
+Vaishali Nagar West, Jaipur
